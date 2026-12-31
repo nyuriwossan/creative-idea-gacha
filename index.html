@@ -98,7 +98,8 @@
       <details class="panel accordion backup-panel"><summary>バックアップ・取り込み</summary><p class="note">保存済み作品のJSONに、現在の未保存編集は含みません。表示日時は書き出し操作の時刻です。ファイルを実際に保管したかは確認できません。取り込みは既存作品を残して追加します。最大5MiB・500件。</p><div class="inline-actions"><button id="exportAll">保存済み作品すべてをJSON保存</button><label class="file-button">JSONを選ぶ<input id="importFile" type="file" accept=".json,application/json"></label><button id="exportRaw" hidden>元データを取り出す</button></div><p id="importPreview" class="note" aria-live="polite"></p><button id="confirmImport" class="secondary" hidden>確認した作品を追加する</button></details>
     </section>
   </main>
-  <footer><p>引くのはきっかけ。物語をつくるのは、あなた。</p><p class="note">ログイン不要・外部AIへの自動送信なし。素材と問いから考える創作の道具です。</p><a href="https://github.com/nyuriwossan/creative-idea-gacha" target="_blank" rel="noreferrer">GitHub</a></footer>
+  <footer><p>引くのはきっかけ。物語をつくるのは、あなた。</p><p class="note">ログイン不要・外部AIへの自動送信なし。素材と問いから考える創作の道具です。</p><a href="https://github.com/nyuriwossan/creative-idea-gacha" target="_blank" rel="noreferrer">GitHub</a><p data-tool-terms="1.0" style="font-size:.875rem;line-height:1.55;margin:.75rem 0;overflow-wrap:anywhere">個人・商用利用OK／出力物の配布・販売OK／クレジット不要<br>ツール本体の無断改変・再配布・販売・転用は禁止<br><a href="./terms.html">詳しい利用条件</a></p>
+</footer>
   <div class="action-bar" role="group" aria-label="よく使う操作">
     <button id="rollAll" class="primary"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>固定以外を引く</button>
     <button id="openHandoff" class="secondary">AIに渡す</button>
